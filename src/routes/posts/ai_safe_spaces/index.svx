@@ -1,0 +1,25 @@
+---
+title: "I want no-Ai zones"
+tags: Writing
+first: 2026-11-15
+last: 2026-11-15
+uuid: f8e4cf2b-e996-4064-be4b-a60d88a0adb8
+---
+
+Ai is literally everywhere and anywhere. It's spreading like wildfire. There are no places where human conversation is protected.
+
+There are so much text being thrown out there without any consequences. People have no consciences for other's consciousness. And it's so normalised nowadays that no one out rightly dismisses it and just accepts it as part of the job.
+
+This is because Ai made the production of ideas are now so much cheaper, the authors are throwing the onerous of verification to the reader. There are messages I read that the author clearly has not read themselves. This is somewhat similar to sending voice notes, where it's easier to the sender but much worse for the reader, at a much larger scale.
+
+I know the benefits of Ai communication. Many automations and summarisation, or diagram creation are indeed useful and can drastically reduces the effort of creating such things.
+
+My proposal here is to have no-Ai zones at places that matters. Places where only humans are allowed in. No always-on agents listening, no cleaning of text, just pure unaltered written communication between people.
+
+I believe having the added friction of communication limits random discourse.
+
+> I noticed a similar phenomenon recently with our work barista. Someone had a great idea to try and allow people to order their coffees through an app. It did make it easy to order a coffee, instead of making the coffee trek. But what happened was that the coffee queue became always full and individual coffees can now expect a wait of over an hour. People would also now order coffee's and not taking them. Making it easier made the experience of everyone worse.
+
+It also limits people who have no context or ideas on a topic to not comment. Which is helpful to not get distracted.
+
+If I could pick one zone I would choose Project/Product planning i.e. Linear tickets to be purely human driven. Half the work to deliver something useful is to ensure each unit of work adds to the completion. With Ai generating, it conflates the boundary of what a human understands as complete versus what the Ai defines as done. The verbosity of these tickets also makes it hard to grasp the why, which is usually the main point.

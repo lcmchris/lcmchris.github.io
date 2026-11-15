@@ -27,7 +27,7 @@ The 3 evaluation metrics are Mean Absolute Error, Differential Expression Score 
 
 Metrics are measured based on baseline value. The baselines are created using the aggregate cell-mean change.
 The baseline ended up being 0.027 for MAE, 0.106 for DES and 0.514 for PDS.
-<img src='./img/vcc_pds_dominates_scoring.png' width="" alt='Graphs by Fleetwood in discord https://discord.com/channels/1385383995704999947/1389397364401373335/1424753215131357286'>
+<img src='./vcc_pds_dominates_scoring.png' width="" alt='Graphs by Fleetwood in discord https://discord.com/channels/1385383995704999947/1389397364401373335/1424753215131357286'>
 Because DES and PDS are then scaled so that 1 is perfect while MAE is scaled so that 0 is perfect. This meant the gradient of the points value is vastly different. A single point increase in PDS amounts to much more than either DES or MAE. The added fact that any score under the baseline is cropped to zero, it meant MAE is almost useless (regardless of what the organisers are trying to convince us).
 
 > We made a design choice this year not to penalize models that perform worse than the baseline on any one metric because they may still outperform on other metrics. We understand there is a downside to this approach: as the current leaderboard shows, some top-performing models are not doing well at all on MAE. But that does not mean MAE can’t be a differentiating factor, if some Challengers find a way to do better on that metric. https://discord.com/channels/1385383995704999947/1423038641764175882/1423746443583291516
@@ -50,8 +50,8 @@ My attempt is to leverage a simple encoder-only transformer based on the followi
 
 I never managed to get a proper validation workflow working with the validation set (which is a persistent problem amongst other participants as the control cells are different in the test sets). Hence as I was running out of time, I ended up only training via the loss function.
 
-<img src='./img/wandb_train_loss.png' width=600 alt='Wandb Train loss'>
-<img src='./img/wandb_val_loss.png' width =600 alt='Wandb Val loss'>
+<img src='./wandb_train_loss.png' width=600 alt='Wandb Train loss'>
+<img src='./wandb_val_loss.png' width =600 alt='Wandb Val loss'>
 
 On inference, I also pick random control cells from the original set. The charts look nice but the performance was not!
 

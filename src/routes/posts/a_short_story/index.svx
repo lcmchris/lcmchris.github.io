@@ -51,4 +51,4 @@ By the promenade, Chester handed over the tote bag and Natalie chuckled.
 
 ### Day 2 art
 
-<img src='./img/02_art.jpeg' width=400 alt='Nayoa Inoue'>
+<img src='./02_art.jpeg' width=400 alt='Nayoa Inoue'>

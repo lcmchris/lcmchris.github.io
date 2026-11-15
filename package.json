@@ -5,7 +5,11 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "deploy": "pnpm build && pnpm gh-pages -d build "
+    "deploy": "pnpm validate:posts && pnpm build && pnpm gh-pages -d build",
+    "validate:posts": "node scripts/validate-posts.mjs",
+    "new:post": "node scripts/new-post.mjs",
+    "share": "node scripts/share-post.mjs",
+    "substack:draft": "node scripts/substack-draft.mjs"
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^3.0.10",
@@ -15,6 +19,7 @@
     "gh-pages": "^6.3.0",
     "mdsvex": "^0.12.6",
     "mdsvex-relative-images": "^2.0.0",
+    "playwright": "^1.65.0",
     "postcss": "^8.5.6",
     "postcss-load-config": "^6.0.1",
     "svelte": "^5.45.2",

@@ -2,7 +2,7 @@ export const prerender = true;
 import { preloadData } from "$app/navigation";
 import { render } from "svelte/server";
 export const GET = async () => {
-  const allPostFiles = import.meta.glob(`../posts/*.svx`);
+  const allPostFiles = import.meta.glob(`../posts/*/index.svx`);
   const iterablePostFiles = Object.entries(allPostFiles);
 
   const allPosts = await Promise.all(
@@ -23,7 +23,7 @@ export const GET = async () => {
       return {
         meta: metadata,
         tags: metadata.tags,
-        path: path.replace(".svx", "").slice(1).split("./posts/")[1],
+        path: path.split("/").at(-2),
         content: content,
       };
     })

@@ -21,7 +21,7 @@ In this definition then, maybe our risk appetite hasn't changed much as losing i
 If being a risk taker is desirable, is it a skill to learn or is it just an innate attribute you are born with? In my opinion it actually depends on ignorance. As a child, when you have little experiences, you would skateboard, jump into swimming pools and in general be a bit more fearless. This fearlessness or lack of long-term calculations, can help in being more risky. Say for quitting a stable job for a riskier startup option, it helps if you do not factor in all the possible outcomes. Blocking of the high probability of failure
 
 ....
-<img src='./img/12_1_art.jpg' width=200 alt='Sketches'>
-<img src='./img/12_2_art.jpg' width=200 alt='Sketches'>
-<img src='./img/12_3_art.jpg' width=200 alt='Sketches'>
-<img src='./img/12_4_art.jpeg' width=200 alt='Sketches'>
+<img src='./12_1_art.jpg' width=200 alt='Sketches'>
+<img src='./12_2_art.jpg' width=200 alt='Sketches'>
+<img src='./12_3_art.jpg' width=200 alt='Sketches'>
+<img src='./12_4_art.jpeg' width=200 alt='Sketches'>

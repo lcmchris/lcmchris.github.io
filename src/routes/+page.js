@@ -1,5 +1,7 @@
-export const load = async ({ fetch }) => {
-  const allPostFiles = import.meta.glob(`./posts/*.svx`);
+import { POST_TAGS } from "$lib/post-tags.js";
+
+export const load = async () => {
+  const allPostFiles = import.meta.glob(`./posts/*/index.svx`);
   const iterablePostFiles = Object.entries(allPostFiles);
 
   const allPosts = await Promise.all(
@@ -9,21 +11,13 @@ export const load = async ({ fetch }) => {
       return {
         meta: metadata,
         tags: metadata.tags,
-        path: path.replace(".svx", "").slice(1),
+        path: `/posts/${path.split("/").at(-2)}`,
       };
     })
   );
   allPosts.sort((a, b) => new Date(b.meta.first) - new Date(a.meta.first));
-  const allTags = allPosts.reduce((acc, post) => {
-    if (!acc.includes(post.tags)) {
-      acc.push(post.tags);
-    }
-
-    return acc;
-  }, []);
-
   return {
     allPosts,
-    allTags,
+    allTags: POST_TAGS,
   };
 };

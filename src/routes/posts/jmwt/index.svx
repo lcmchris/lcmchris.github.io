@@ -13,4 +13,4 @@ JMWT often embeds a story to the painting or adds intricate small details. This 
 
 ### Day 3 art
 
-<img src='./img/03_art.jpeg' width=400 alt='A bench and scenery'>
+<img src='./03_art.jpeg' width=400 alt='A bench and scenery'>

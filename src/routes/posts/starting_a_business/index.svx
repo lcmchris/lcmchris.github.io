@@ -10,4 +10,4 @@ As a young boy, I was told I had an entrepreneurial spirit and I like to make mo
 
 I look back now and found that period of time with joy. I had freedom to plan my days and to go out on long walks. Hit the gym and did a lot of thinking. These projects also helped me learn proper software engineering concepts and allowed me to find jobs in the startup field.
 
-<img src='./img/05_art.jpg' alt='Sketches' width =400>
+<img src='./05_art.jpg' alt='Sketches' width =400>

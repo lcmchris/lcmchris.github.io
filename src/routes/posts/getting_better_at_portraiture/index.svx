@@ -8,7 +8,7 @@ uuid: dfc6f995-22f9-4bfe-8c49-a0265d65e7e2
 
 As you can tell, my portraiture is not very good.
 
-<img src='./img/06_art.jpg' alt='Female practice' width=400>
+<img src='./06_art.jpg' alt='Female practice' width=400>
 
 In this Advent of Art, I want to change that.
 
