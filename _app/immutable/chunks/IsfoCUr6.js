@@ -30,4 +30,4 @@ premise, I tried learning Japanese for around 3 months. My teacher never once
 brought up teaching me how to write Kanji. It seemed to be a given that I would
 learn how to type instead.</p> <h1>Conclusion</h1> <p>My final conclusion is that learning to physically write is no longer an
 important facet of languages. The design of prose and command of vocabulary are
-vital to good writing.</p>`,1);function m(e){var t=s();o(32),n(e,t)}export{m as default,i as metadata};
+vital to good writing.</p>`,1);function y(e){var t=s();o(32),n(e,t)}export{y as default,i as metadata};

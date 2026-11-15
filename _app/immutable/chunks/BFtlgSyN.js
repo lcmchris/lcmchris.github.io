@@ -1,4 +1,4 @@
-import{f as o,a}from"./Bx5urKML.js";import"./DbovNYc0.js";import{v as i}from"./CzYMjeXN.js";const r={title:"Beyond time",tags:"Writing",first:"2025-12-05T00:00:00.000Z",last:"2025-12-05T00:00:00.000Z",uuid:"8dbc4608-1103-4442-b82a-99b3ac432bf7"},{title:m,tags:d,first:u,last:p,uuid:b}=r;var n=o(`<p>Angelo is swimming in a lido.</p> <blockquote><blockquote><p>Teleportation device
+import{f as o,a}from"./Bx5urKML.js";import"./DbovNYc0.js";import{v as i}from"./CzYMjeXN.js";const r={title:"Beyond time",tags:"Writing",first:"2025-12-05T00:00:00.000Z",last:"2025-12-05T00:00:00.000Z",uuid:"8dbc4608-1103-4442-b82a-99b3ac432bf7"},{title:d,tags:m,first:u,last:p,uuid:b}=r;var n=o(`<p>Angelo is swimming in a lido.</p> <blockquote><blockquote><p>Teleportation device
 Discombopulation and reconstruction.
 Daily usage and is common. What happens to the organic matter left behind?
 Travelling the universe
